@@ -1,0 +1,2 @@
+# Core UDP server and client use Python standard library only (zero runtime dependencies).
+pytest
